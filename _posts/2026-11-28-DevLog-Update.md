@@ -1,6 +1,6 @@
 ---
 title: "DevLog: Working Hard?"
-date: 2026-11-13
+date: 2026-11-28
 lang: en
 language_name: English
 translation_key: devlog-working-hard

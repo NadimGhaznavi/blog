@@ -6,6 +6,7 @@ zh-CN:
   categories:
     journal: "日志"
   tags:
+    "AI SDLC": "AI 辅助的软件开发生命周期"
     "AI Translation": "AI 翻译"
     "German": "德语"
     "Family": "家庭"
@@ -51,6 +52,7 @@ uk:
   categories:
     "journal": "Щоденник"
   tags:
+    "AI SDLC": "SDLC із ШІ"
     "AI Translation": "Переклад за допомогою ШІ"
     "German": "Німецька мова"
     "Family": "Родина"
@@ -103,6 +105,7 @@ de:
     journal: "Tagebuch"
     Python: "Python"
   tags:
+    "AI SDLC": "SDLC mit KI"
     "AI Translation": "KI-Übersetzung"
     "German": "Deutsch"
     "Family": "Familie"
@@ -151,6 +154,7 @@ es:
     Python: "Python"
   tags:
     "AI": "IA"
+    "AI SDLC": "SDLC con IA"
     "AI Translation": "Traducción con IA"
     "Aquaponics": "Acuaponía"
     "Art": "Arte"

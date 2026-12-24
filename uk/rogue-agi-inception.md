@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Як може виникнути неконтрольований загальний штучний інтелект"
 date: 2026-12-13
 lang: uk

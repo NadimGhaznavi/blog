@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "De la semilla a la señal: AI FX"
 date: 2026-05-18
 lang: es

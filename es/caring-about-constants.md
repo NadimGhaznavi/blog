@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "La importancia de las constantes"
 date: 2025-09-11
 lang: es

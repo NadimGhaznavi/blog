@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "El poder de las imágenes"
 date: 2025-09-19
 lang: es

@@ -8,11 +8,11 @@ date: 2025-01-25
 category: journal
 tags:
   - osoyalce.com
-  - DB4E
+  - Db4E
   - XMR
   - Monero
   - Blog
-layout: posts
+layout: article
 permalink: /uk/journal/the-main-website/
 ---
 

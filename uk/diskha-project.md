@@ -12,7 +12,7 @@ tags:
   - rsync
   - data replication
   - SMART monitoring
-layout: posts
+layout: article
 permalink: /uk/journal/diskha-project/
 ---
 

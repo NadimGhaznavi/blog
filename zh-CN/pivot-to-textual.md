@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "转向 Textual"
 date: 2025-06-27
 category: journal
@@ -10,7 +10,7 @@ translation_key: pivot-to-textual
 permalink: /zh-CN/journal/pivot-to-textual/
 tags:
   - Textual
-  - db4e
+  - Db4E
 ---
 
 最近我一直埋头开发 **Db4E**，把 Monero 挖矿基础设施、MongoDB 集成和各种服务编排功能组合起来。有一段时间，我试着给它套上一层基于 Urwid 的界面。

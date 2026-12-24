@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "调整博客网站的布局"
 date: 2025-01-25
 category: journal

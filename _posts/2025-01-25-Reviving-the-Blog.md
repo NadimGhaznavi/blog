@@ -7,7 +7,6 @@ date: 2025-01-25
 category: journal
 tags: 
   - Blog
-layout: posts
 ---
 
 It's been a while since I started and then abandoned this blog. My last post was in June of 2024!!

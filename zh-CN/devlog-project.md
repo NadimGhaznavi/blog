@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Git 时间追踪器"
 date: 2026-11-01
 lang: zh-CN
@@ -13,7 +12,7 @@ tags:
   - Blog
   - DevLog
   - Time Tracker
-  - git
+  - Git
 ---
 
 我开发了 [DevLog](https://devlog.osoyalce.com)，用来记录自己在开源项目上花了多少时间。我不想加入一大堆花哨的功能，只需要最基本的东西。下面就是我做出来的成果。

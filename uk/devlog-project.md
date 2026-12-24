@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Відстеження часу за допомогою Git"
 date: 2026-11-01
 lang: uk
@@ -13,7 +12,7 @@ tags:
   - Blog
   - DevLog
   - Time Tracker
-  - git
+  - Git
 ---
 
 Я створив [DevLog](https://devlog.osoyalce.com), щоб відстежувати, скільки часу витрачаю на свої проєкти з відкритим кодом. Мені не потрібна була купа складних функцій, лише найнеобхідніше. Ось що вийшло.

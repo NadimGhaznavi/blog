@@ -8,7 +8,6 @@ category: journal
 tags: 
   - Aquaponics
   - racoon tiger shrimp
-layout: posts
 ---
 
 This week, I introduced 15 raccoon tiger shrimp—plus a surprise 2 bonus—to my aquarium. After a proper acclimatization, I released them into the tank… and just like that, they vanished.

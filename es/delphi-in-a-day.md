@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Delphi en un día"
 date: 2026-04-21
 lang: es

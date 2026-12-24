@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "BMForge-Projekt"
 date: 2026-10-25
 lang: de

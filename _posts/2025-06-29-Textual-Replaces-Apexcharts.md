@@ -6,9 +6,8 @@ title: "Textual Replaces ApexCharts"
 date: 2025-06-29
 category: journal
 tags: 
-  - db4e
+  - Db4E
   - Textual
-layout: posts
 ---
 
 The original reporting system was a set of static dashboards built using GitHub Pages, JavaScript, and ApexCharts. It pulled data from my mining setup — via log parsers and CSV exports — and rendered clean, interactive graphs. Fast to prototype, zero maintenance, and visually solid. But it was always separate from the core system. A sidecar, not a cockpit.

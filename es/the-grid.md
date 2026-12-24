@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Simulando la red eléctrica"
 date: 2026-04-26
 lang: es

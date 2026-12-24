@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Meine Kunst auf Etsy"
 date: 2025-11-23
 lang: de

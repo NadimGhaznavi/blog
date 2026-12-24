@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Del prototipo al producto (4/4)"
 date: 2026-09-19
 lang: es

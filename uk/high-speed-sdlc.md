@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Життєвий цикл розробки ПЗ на повній швидкості"
 date: 2026-12-18
 lang: uk

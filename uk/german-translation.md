@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Переклад німецькою"
 date: 2026-10-24
 lang: uk

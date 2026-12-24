@@ -9,7 +9,7 @@ category: Python
 tags:
   - Python
   - systemd
-layout: posts
+layout: article
 permalink: /uk/journal/released-db4e-systemd/
 ---
 

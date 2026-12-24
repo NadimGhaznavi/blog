@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Ich belebe meinen Blog wieder"
 date: 2025-01-25
 lang: de

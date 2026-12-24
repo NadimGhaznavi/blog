@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Die Hauptwebsite"
 date: 2025-01-25
 lang: de
@@ -11,7 +10,7 @@ permalink: /de/journal/the-main-website/
 category: journal
 tags:
   - osoyalce.com
-  - DB4E
+  - Db4E
   - XMR
   - Monero
   - Blog

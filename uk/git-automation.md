@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "Автоматизація Git"
 date: 2026-10-21
 lang: uk

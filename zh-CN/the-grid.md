@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "模拟电力网络"
 date: 2026-04-26
 category: journal

@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Eine lokale LLM schreibt Haikus (1/4)"
 date: 2026-08-29
 lang: de

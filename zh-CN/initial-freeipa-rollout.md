@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "FreeIPA 初始部署"
 date: 2026-11-14
 lang: zh-CN

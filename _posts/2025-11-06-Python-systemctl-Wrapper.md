@@ -10,7 +10,6 @@ tags:
   - systemd
   - SystemCtl
   - Python
-layout: posts
 ---
 
 I’ve been working on **Db4E**, my Monero deployment, operations and analytics platform. It uses Linux systemd to spin up manage *Monero*, *P2Pool* and *XMRig* instances as well as the *Db4E* service itself. As part of that work, I created **SystemCtl**, a small Python module that wraps the Linux systemctl command in a clean, object-oriented API. 

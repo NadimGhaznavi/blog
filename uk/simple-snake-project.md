@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Simple Snake: простий вступ до навчання з підкріпленням"
 date: 2026-11-29
 lang: uk

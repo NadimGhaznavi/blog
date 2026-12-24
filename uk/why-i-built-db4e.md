@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Чому я створив Db4E"
 date: 2025-07-09
 category: journal

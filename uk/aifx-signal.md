@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Від зерна до сигналу: AI FX"
 date: 2026-05-18
 category: journal

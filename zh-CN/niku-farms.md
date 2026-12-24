@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "NIKU Farms"
 date: 2025-02-20
 category: journal

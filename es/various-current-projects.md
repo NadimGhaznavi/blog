@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "En qué estoy trabajando"
 date: 2024-06-01
 lang: es

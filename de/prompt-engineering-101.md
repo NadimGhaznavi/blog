@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Einführung ins Prompt Engineering (3/4)"
 date: 2026-09-12
 lang: de

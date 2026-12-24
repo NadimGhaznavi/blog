@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "DevLog 最新进展"
 date: 2026-11-13
 lang: zh-CN

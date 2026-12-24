@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Versiones recientes"
 date: 2026-12-18
 lang: es

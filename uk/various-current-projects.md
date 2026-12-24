@@ -10,7 +10,7 @@ tags:
   - Blog
   - Sally
   - Movie reviews
-layout: posts
+layout: article
 permalink: /uk/journal/various-current-projects/
 ---
 

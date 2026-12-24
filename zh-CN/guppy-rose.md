@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "孔雀鱼送来的一朵玫瑰花苞"
 date: 2026-01-28
 category: journal

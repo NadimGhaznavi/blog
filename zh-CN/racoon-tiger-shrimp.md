@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "它们去哪儿了？欢迎 17 只浣熊虎纹虾入住鱼缸"
 date: 2025-07-29
 category: journal

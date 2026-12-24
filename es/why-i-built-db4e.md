@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Por qué desarrollé Db4E"
 date: 2025-07-09
 lang: es

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Mein Blog auf vereinfachtem Chinesisch"
 date: 2026-10-18
 lang: de

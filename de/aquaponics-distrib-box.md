@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Wasserverteilerbox für die Aquaponikanlage"
 date: 2026-10-27
 lang: de

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Animando a Ax3l mientras juega Snake"
 date: 2026-10-11
 lang: es

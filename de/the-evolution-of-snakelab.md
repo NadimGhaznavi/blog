@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Die Entwicklung von Snake Lab (2/4)"
 date: 2026-09-05
 lang: de

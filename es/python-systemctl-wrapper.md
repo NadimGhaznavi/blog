@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Una interfaz Python para systemctl"
 date: 2025-11-06
 lang: es

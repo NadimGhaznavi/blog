@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "KI-Sicherheit: Leitplanken versus Alignment"
 date: 2026-11-29
 lang: de

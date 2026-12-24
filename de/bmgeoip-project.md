@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Lokale GeoIP-Datenbank"
 date: 2026-10-05
 lang: de
@@ -13,7 +12,7 @@ tags:
   - geoip
   - ip-geolocation
   - mariadb
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Das Stromnetz simulieren"
 date: 2026-04-26
 lang: de

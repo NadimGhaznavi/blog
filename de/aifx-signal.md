@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Vom Samen zum Signal: AI FX"
 date: 2026-05-18
 lang: de

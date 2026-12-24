@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Simple Snake: Una introducción sencilla al aprendizaje por refuerzo"
 date: 2026-11-29
 lang: es

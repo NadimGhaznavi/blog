@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "Git 自动化"
 date: 2026-10-21
 lang: zh-CN

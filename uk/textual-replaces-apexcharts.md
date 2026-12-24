@@ -7,9 +7,9 @@ title: "Textual замінює ApexCharts"
 date: 2025-06-29
 category: journal
 tags:
-  - db4e
+  - Db4E
   - Textual
-layout: posts
+layout: article
 permalink: /uk/journal/textual-replaces-apexcharts/
 ---
 

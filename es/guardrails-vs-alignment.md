@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Seguridad de la IA: barreras de protección frente a alineación"
 date: 2026-11-29
 lang: es

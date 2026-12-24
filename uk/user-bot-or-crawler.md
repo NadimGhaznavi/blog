@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Користувач, бот чи краулер?"
 date: 2026-11-14
 lang: uk

@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "AI 贪吃蛇实验室"
 date: 2025-10-16
 category: journal

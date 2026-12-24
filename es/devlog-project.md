@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Registro de tiempo con Git"
 date: 2026-11-01
 lang: es
@@ -13,7 +12,7 @@ tags:
   - Blog
   - DevLog
   - Time Tracker
-  - git
+  - Git
 ---
 
 Creé [DevLog](https://devlog.osoyalce.com) para llevar un registro del tiempo que dedicaba a mis proyectos de código abierto. No quería un montón de funciones sofisticadas, solo lo básico. Este es el resultado.

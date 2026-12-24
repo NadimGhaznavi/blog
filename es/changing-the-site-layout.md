@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Un nuevo diseño para el blog"
 date: 2025-01-25
 lang: es

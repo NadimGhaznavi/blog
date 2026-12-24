@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Чому варто дбати про константи"
 date: 2025-09-11
 category: journal

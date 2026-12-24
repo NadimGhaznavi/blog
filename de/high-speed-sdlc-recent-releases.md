@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Aktuelle Releases"
 date: 2026-12-18
 lang: de

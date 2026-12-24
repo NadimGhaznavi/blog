@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Traducción al ucraniano"
 date: 2026-10-23
 lang: es

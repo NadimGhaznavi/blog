@@ -10,7 +10,7 @@ tags:
   - Aquaponics
   - Guppies
   - Roses
-layout: posts
+layout: article
 permalink: /uk/journal/guppy-rose/
 ---
 

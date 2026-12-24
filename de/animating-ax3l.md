@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Ax3l beim Snake-Spielen animieren"
 date: 2026-10-11
 lang: de

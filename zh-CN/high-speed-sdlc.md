@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "全速运转的软件开发生命周期"
 date: 2026-12-18
 lang: zh-CN

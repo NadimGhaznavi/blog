@@ -1,6 +1,5 @@
 ---
 layout: single
-author_profile: true
 title: "Estrategia de ramas de Git"
 lang: es
 locale: es

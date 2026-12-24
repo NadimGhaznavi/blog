@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "我的博客推出简体中文版了！"
 date: 2026-10-18
 lang: zh-CN
@@ -7,7 +7,6 @@ locale: zh-CN
 language_name: 简体中文
 translation_key: my-blog-in-simplified-chinese
 permalink: /zh-CN/journal/my-blog-in-simplified-chinese/
-author_profile: true
 tags:
   - 博客
   - Minimal-Mistakes

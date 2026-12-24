@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Основи промпт-інжинірингу (3/4)"
 date: 2026-09-12
 category: journal

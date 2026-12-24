@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "文档真的很重要"
 date: 2025-07-02
 category: journal

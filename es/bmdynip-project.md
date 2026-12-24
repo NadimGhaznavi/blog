@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Servicio de DNS dinámico"
 date: 2026-10-07
 lang: es
@@ -11,9 +10,9 @@ permalink: /es/journal/bmdynip-project/
 category: journal
 tags:
   - dynamic-dns
-  - dns
+  - DNS
   - godaddy
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

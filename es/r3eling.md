@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Una IA para organizar mis películas"
 date: 2026-09-27
 lang: es

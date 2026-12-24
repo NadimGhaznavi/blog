@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Simple Snake: Ein leichter Einstieg ins Reinforcement Learning"
 date: 2026-11-29
 lang: de

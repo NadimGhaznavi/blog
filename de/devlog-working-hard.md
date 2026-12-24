@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "DevLog: Fleißig am Werk?"
 date: 2026-11-28
 lang: de

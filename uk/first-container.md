@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Мій перший контейнер у K3s"
 date: 2026-12-17
 lang: uk

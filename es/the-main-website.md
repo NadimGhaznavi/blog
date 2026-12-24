@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "El sitio web principal"
 date: 2025-01-25
 lang: es
@@ -11,7 +10,7 @@ permalink: /es/journal/the-main-website/
 category: journal
 tags:
   - osoyalce.com
-  - DB4E
+  - Db4E
   - XMR
   - Monero
   - Blog

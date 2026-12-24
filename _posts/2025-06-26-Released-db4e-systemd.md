@@ -8,7 +8,6 @@ category: Python
 tags: 
   - Python
   - systemd
-layout: posts
 ---
 
 I recently published a small Python module to PyPI and GitHub: [`db4e-systemd`](https://pypi.org/project/db4e-systemd/), a lightweight wrapper around `systemctl` that lets you control services (start, stop, enable, disable, status) directly from Python with clean, minimal code.

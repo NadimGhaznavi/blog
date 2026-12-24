@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Publicado Db4E SystemD"
 date: 2025-06-26
 lang: es

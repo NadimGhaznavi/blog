@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Snake Lab 的演变（2/4）"
 date: 2026-09-05
 category: journal

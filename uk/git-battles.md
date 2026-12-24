@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "Випуски програм із Git"
 date: 2025-07-06
 category: journal

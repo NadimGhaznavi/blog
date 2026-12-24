@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Eine LLM sortiert meine Filmsammlung"
 date: 2026-09-27
 lang: de

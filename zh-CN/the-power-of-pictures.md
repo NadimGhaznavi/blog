@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "图解的力量"
 date: 2025-09-19
 category: journal

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "La documentación importa"
 date: 2025-07-02
 lang: es

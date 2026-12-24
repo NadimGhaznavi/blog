@@ -9,7 +9,6 @@ tags:
   - Constants
   - Python
   - Db4E
-layout: posts
 ---
 
 This post is about using constants in your code. Why it matters, what the benefits are and how you can do it well. I'm sad to say, I learned this the hard way. Initially I didn't use many constants in my code.

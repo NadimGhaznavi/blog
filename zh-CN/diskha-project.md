@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "DiskHA：磁盘复制、健康检查与电子邮件告警"
 date: 2026-10-16
 category: journal

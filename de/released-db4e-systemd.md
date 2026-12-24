@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Db4E SystemD veröffentlicht"
 date: 2025-06-26
 lang: de

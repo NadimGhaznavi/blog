@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "用 LLM 整理我的电影收藏"
 date: 2026-09-27
 category: journal

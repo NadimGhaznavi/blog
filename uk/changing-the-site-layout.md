@@ -10,7 +10,7 @@ tags:
   - Blog
   - jekyll
   - GitHub pages
-layout: posts
+layout: article
 permalink: /uk/journal/changing-the-site-layout/
 ---
 

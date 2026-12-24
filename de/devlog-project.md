@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Zeiterfassung mit Git"
 date: 2026-11-01
 lang: de
@@ -13,7 +12,7 @@ tags:
   - Blog
   - DevLog
   - Time Tracker
-  - git
+  - Git
 ---
 
 Ich habe [DevLog](https://devlog.osoyalce.com) entwickelt, um zu verfolgen, wie viel Zeit ich für meine Open-Source-Projekte aufwende. Ich wollte keine Unmenge ausgefallener Funktionen, sondern nur das Nötigste. Das ist dabei herausgekommen.

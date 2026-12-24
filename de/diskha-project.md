@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "DiskHA: Datenträgerreplikation, Zustandsprüfung und E-Mail-Warnungen"
 date: 2026-10-16
 lang: de

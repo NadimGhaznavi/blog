@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Оновлення DevLog"
 date: 2026-11-13
 lang: uk

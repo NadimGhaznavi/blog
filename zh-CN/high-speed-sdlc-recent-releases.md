@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "近期发布的版本"
 date: 2026-12-18
 lang: zh-CN

@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Aquaponik-Update Nr. 1"
 date: 2024-06-06
 lang: de

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Noch eine Rose aus meiner Aquaponikanlage"
 date: 2026-10-22
 lang: de

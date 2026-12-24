@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "我的 Etsy 艺术商店"
 date: 2025-11-23
 category: journal

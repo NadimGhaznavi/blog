@@ -10,7 +10,7 @@ tags:
   - Blog
   - DevLog
   - Time Tracker
-  - git
+  - Git
 ---
 
 I created [DevLog](https://devlog.osoyalce.com) to help me track how much time I was spending on my open-source projects. I didn't want tons of fancy features, just basic stuff. This is what I came up with.

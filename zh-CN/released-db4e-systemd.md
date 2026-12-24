@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Db4E SystemD 正式发布"
 date: 2025-06-26
 category: Python

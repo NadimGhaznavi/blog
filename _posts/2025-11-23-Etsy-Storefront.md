@@ -10,7 +10,6 @@ tags:
   - Storefront
   - Art
   - Painting
-layout: posts
 ---
 
 I setup an [Etsy Storefront](https://www.etsy.com/shop/Osoyalce) to sell high quality, museum grade prints of some of my artwork. 

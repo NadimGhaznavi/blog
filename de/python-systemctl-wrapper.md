@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Eine Python-Hülle für systemctl"
 date: 2025-11-06
 lang: de

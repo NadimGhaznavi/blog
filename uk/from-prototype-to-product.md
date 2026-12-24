@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Від прототипу до продукту (4/4)"
 date: 2026-09-19
 category: journal

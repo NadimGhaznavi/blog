@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "MyCount：网站分析与营销"
 date: 2026-10-17
 lang: zh-CN
@@ -7,7 +7,6 @@ locale: zh-CN
 language_name: 简体中文
 translation_key: mycount-website-analytics
 permalink: /zh-CN/journal/mycount-website-analytics/
-author_profile: true
 tags:
   - MyCount
   - BMGeoIP

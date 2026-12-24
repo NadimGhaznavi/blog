@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "DevLog：我够拼吗？"
 date: 2026-11-28
 lang: zh-CN

@@ -1,6 +1,5 @@
 ---
 layout: home
-author_profile: true
 title: "Blog"
 lang: de
 locale: de

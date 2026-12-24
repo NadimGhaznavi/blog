@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Actualización de acuaponía n.º 1"
 date: 2024-06-06
 lang: es

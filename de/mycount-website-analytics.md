@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "MyCount: Webanalyse und Marketing"
 date: 2026-10-17
 lang: de

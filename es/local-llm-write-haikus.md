@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Un modelo de lenguaje local escribe haikus (1/4)"
 date: 2026-08-29
 lang: es

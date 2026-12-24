@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Woran ich gerade arbeite"
 date: 2024-06-01
 lang: de

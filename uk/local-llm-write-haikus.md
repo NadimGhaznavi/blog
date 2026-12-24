@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Локальна LLM пише хайку (1/4)"
 date: 2026-08-29
 category: journal

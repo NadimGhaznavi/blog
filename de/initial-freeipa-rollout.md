@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Erste FreeIPA-Einführung"
 date: 2026-11-14
 lang: de

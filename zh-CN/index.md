@@ -1,6 +1,5 @@
 ---
 layout: home
-author_profile: true
 title: "博客"
 lang: zh-CN
 locale: zh-CN

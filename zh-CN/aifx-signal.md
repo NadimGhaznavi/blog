@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "从种子到信号：AI FX"
 date: 2026-05-18
 category: journal

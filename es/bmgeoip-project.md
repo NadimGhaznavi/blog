@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Base de datos GeoIP local"
 date: 2026-10-05
 lang: es
@@ -13,7 +12,7 @@ tags:
   - geoip
   - ip-geolocation
   - mariadb
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

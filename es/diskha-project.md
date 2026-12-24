@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "DiskHA: replicación de discos, monitoreo y alertas por correo"
 date: 2026-10-16
 lang: es

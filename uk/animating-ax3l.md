@@ -7,7 +7,7 @@ title: "Як Ax3l грає в «Змійку»: анімація"
 date: 2026-10-11
 category: journal
 tags: []
-layout: posts
+layout: article
 permalink: /uk/journal/animating-ax3l/
 ---
 

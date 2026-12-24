@@ -10,7 +10,7 @@ tags:
   - Delphi
   - Programming
   - Windows
-layout: posts
+layout: article
 permalink: /uk/journal/delphi-in-a-day/
 ---
 

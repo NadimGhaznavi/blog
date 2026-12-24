@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "DevLog: Добряче попрацював?"
 date: 2026-11-28
 lang: uk

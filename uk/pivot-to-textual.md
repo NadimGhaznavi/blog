@@ -8,8 +8,8 @@ date: 2025-06-27
 category: journal
 tags:
   - Textual
-  - db4e
-layout: posts
+  - Db4E
+layout: article
 permalink: /uk/journal/pivot-to-textual/
 ---
 

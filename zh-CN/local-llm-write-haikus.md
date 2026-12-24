@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "本地 LLM 写俳句（1/4）"
 date: 2026-08-29
 category: journal

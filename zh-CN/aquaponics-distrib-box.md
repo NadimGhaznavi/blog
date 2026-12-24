@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "鱼菜共生系统的分水箱"
 date: 2026-10-27
 lang: zh-CN

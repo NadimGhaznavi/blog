@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Wo sind sie hin? 17 Raccoon-Tigergarnelen ziehen ein"
 date: 2025-07-29
 lang: de

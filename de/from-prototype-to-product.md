@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Vom Prototyp zum Produkt (4/4)"
 date: 2026-09-19
 lang: de

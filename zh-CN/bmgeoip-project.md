@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "本地 GeoIP 数据库"
 date: 2026-10-05
 category: journal
@@ -12,7 +12,7 @@ tags:
   - geoip
   - ip-geolocation
   - mariadb
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

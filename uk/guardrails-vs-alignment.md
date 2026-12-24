@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Безпека ШІ: захисні обмеження проти узгодження з людськими цінностями"
 date: 2026-11-29
 lang: uk

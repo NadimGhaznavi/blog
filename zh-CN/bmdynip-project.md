@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "动态 DNS 服务"
 date: 2026-10-07
 category: journal
@@ -10,9 +10,9 @@ translation_key: bmdynip-project
 permalink: /zh-CN/journal/bmdynip-project/
 tags:
   - dynamic-dns
-  - dns
+  - DNS
   - godaddy
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

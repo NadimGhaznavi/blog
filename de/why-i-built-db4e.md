@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Warum ich Db4E entwickelt habe"
 date: 2025-07-09
 lang: de

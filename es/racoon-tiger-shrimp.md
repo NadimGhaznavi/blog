@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "¿Dónde se metieron? Llegan 17 camarones tigre mapache"
 date: 2025-07-29
 lang: es

@@ -1,4 +1,5 @@
 ---
+layout: article
 lang: uk
 locale: uk
 language_name: Українська

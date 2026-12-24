@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Despliegue inicial de FreeIPA"
 date: 2026-11-14
 lang: es

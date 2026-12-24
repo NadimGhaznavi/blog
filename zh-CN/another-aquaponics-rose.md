@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "鱼菜共生系统又开出一朵玫瑰！"
 date: 2026-10-22
 lang: zh-CN

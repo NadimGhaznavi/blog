@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Короб для розподілу води в аквапоніці"
 date: 2026-10-27
 lang: uk

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Traducción al alemán"
 date: 2026-10-24
 lang: es

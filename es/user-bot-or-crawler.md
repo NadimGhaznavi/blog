@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "¿Usuario, bot o rastreador?"
 date: 2026-11-14
 lang: es

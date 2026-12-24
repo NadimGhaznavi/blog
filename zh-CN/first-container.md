@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "我在 K3s 上运行的第一个容器"
 date: 2026-12-17
 lang: zh-CN

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Veröffentlichen mit Git"
 date: 2025-07-06
 lang: de

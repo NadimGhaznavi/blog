@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Publicar versiones con Git"
 date: 2025-07-06
 lang: es

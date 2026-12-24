@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Mensch, Bot oder Crawler?"
 date: 2026-11-14
 lang: de

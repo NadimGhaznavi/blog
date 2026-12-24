@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "主网站"
 date: 2025-01-25
 category: journal
@@ -10,7 +10,7 @@ translation_key: the-main-website
 permalink: /zh-CN/journal/the-main-website/
 tags:
   - osoyalce.com
-  - DB4E
+  - Db4E
   - XMR
   - Monero
   - Blog

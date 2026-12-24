@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Introducción a la ingeniería de prompts (3/4)"
 date: 2026-09-12
 lang: es

@@ -10,9 +10,9 @@ tags:
   - geoip
   - ip-geolocation
   - mariadb
-  - self-hosted
+  - Self-Hosted
   - homelab
-layout: posts
+layout: article
 permalink: /uk/journal/bmgeoip-project/
 ---
 

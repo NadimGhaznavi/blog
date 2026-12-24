@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "让博客重新活起来"
 date: 2025-01-25
 category: journal

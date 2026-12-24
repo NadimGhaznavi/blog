@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "El cambio a Textual"
 date: 2025-06-27
 lang: es
@@ -11,7 +10,7 @@ permalink: /es/journal/pivot-to-textual/
 category: journal
 tags:
   - Textual
-  - db4e
+  - Db4E
 ---
 
 He estado metido hasta el cuello en mi proyecto **Db4E**, integrando la infraestructura de minería de Monero, MongoDB y bastante lógica de orquestación. Durante un tiempo intenté montar encima una interfaz basada en Urwid.

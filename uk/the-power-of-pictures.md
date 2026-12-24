@@ -11,7 +11,7 @@ tags:
   - Class Diagrams
   - Programming
   - Python
-layout: posts
+layout: article
 permalink: /uk/journal/the-power-of-pictures/
 ---
 

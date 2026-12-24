@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "一天学 Delphi"
 date: 2026-04-21
 category: journal

@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "一个小实验：AI FX"
 date: 2026-04-17
 category: journal
@@ -11,7 +11,8 @@ permalink: /zh-CN/journal/hello-ai-fx/
 tags:
   - AI
   - FOREX
-  - Textual---
+  - Textual
+---
 
 我曾经接触过一些交易系统。在美林证券工作时，我负责支持*订单审计追踪系统*（[OATS](https://www.finra.org/filing-reporting/market-transparency-reporting/order-audit-trail-system-oats-ROT)），这是 NASDAQ 要求的一套合规系统。它的目标理论上很简单，实践中却至关重要：确保机构不会利用客户交易活动谋取不公平优势。这类系统的设计目的就是发现本不该出现的行为模式。
 

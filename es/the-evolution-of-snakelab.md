@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "La evolución de Snake Lab (2/4)"
 date: 2026-09-05
 lang: es

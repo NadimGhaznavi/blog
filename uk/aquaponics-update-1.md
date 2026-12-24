@@ -8,7 +8,7 @@ date: 2024-06-06
 category: journal
 tags:
   - Aquaponics
-layout: posts
+layout: article
 permalink: /uk/journal/aquaponics-update-1/
 ---
 

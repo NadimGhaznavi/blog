@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Mi arte en Etsy"
 date: 2025-11-23
 lang: es

@@ -1,5 +1,5 @@
 ---
-layout: single
+layout: article
 title: "使用 Git 进行发布"
 date: 2025-07-06
 category: journal

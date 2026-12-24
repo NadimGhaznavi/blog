@@ -9,7 +9,6 @@ tags:
   - Blog
   - Sally
   - Movie reviews
-layout: posts
 ---
 
 * [The XMR Mining Farm](https://xmr.osoyalce.com/) complete with [this eye-popping chart](https://xmr.osoyalce.com/2024/05/29/XMR-Earnings.html)

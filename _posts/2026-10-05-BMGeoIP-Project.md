@@ -9,7 +9,7 @@ tags:
   - geoip
   - ip-geolocation
   - mariadb
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

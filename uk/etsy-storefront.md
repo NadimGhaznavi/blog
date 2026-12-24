@@ -11,7 +11,7 @@ tags:
   - Storefront
   - Art
   - Painting
-layout: posts
+layout: article
 permalink: /uk/journal/etsy-storefront/
 ---
 

@@ -10,7 +10,6 @@ tags:
   - Class Diagrams
   - Programming
   - Python
-layout: posts
 ---
 
 You know that saying, *"A picture is worth a thousand words."*? In programming, I'd argue it can be worth a thousand lines of code...

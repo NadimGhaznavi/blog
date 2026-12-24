@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "AI Snake Lab"
 date: 2025-10-16
 lang: es

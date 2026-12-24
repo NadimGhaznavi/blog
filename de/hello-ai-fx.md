@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Ein kleines Experiment: AI FX"
 date: 2026-04-17
 lang: de

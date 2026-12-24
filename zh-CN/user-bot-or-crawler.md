@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "访客、机器人还是爬虫？"
 date: 2026-11-14
 lang: zh-CN

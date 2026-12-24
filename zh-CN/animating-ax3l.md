@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Ax3l 玩贪吃蛇的动画"
 date: 2026-10-11
 category: journal

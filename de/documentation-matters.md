@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Dokumentation ist wichtig"
 date: 2025-07-02
 lang: de

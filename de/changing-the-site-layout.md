@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Ein neues Layout für meinen Blog"
 date: 2025-01-25
 lang: de

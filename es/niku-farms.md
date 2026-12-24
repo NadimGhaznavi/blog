@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "NIKU Farms"
 date: 2025-02-20
 lang: es

@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "为什么我开发了 Db4E"
 date: 2025-07-09
 category: journal

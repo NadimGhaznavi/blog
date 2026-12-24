@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Caja distribuidora de agua para acuaponía"
 date: 2026-10-27
 lang: es

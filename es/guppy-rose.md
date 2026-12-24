@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Un capullo de rosa gracias a los guppies"
 date: 2026-01-28
 lang: es

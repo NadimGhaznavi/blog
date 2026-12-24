@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Python systemctl 封装模块"
 date: 2025-11-06
 category: journal

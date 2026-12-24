@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "Моделювання електромережі"
 date: 2026-04-26
 category: journal

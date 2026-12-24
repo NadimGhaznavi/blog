@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "AI Snake Lab — лабораторія ШІ для «Змійки»"
 date: 2025-10-16
 category: journal

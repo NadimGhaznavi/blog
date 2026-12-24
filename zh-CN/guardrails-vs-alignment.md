@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "AI 安全：安全护栏与对齐"
 date: 2026-11-29
 lang: zh-CN

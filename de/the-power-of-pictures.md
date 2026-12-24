@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Die Macht der Bilder"
 date: 2025-09-19
 lang: de

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "El ciclo de vida del desarrollo de software a toda velocidad"
 date: 2026-12-18
 lang: es

@@ -11,7 +11,7 @@ tags:
   - Blog
   - Aquaponics
   - Rose
-layout: single
+layout: article
 ---
 
 Моя невеличка аквапонічна система в підвалі подарувала мені ще одну мініатюрну троянду!!!

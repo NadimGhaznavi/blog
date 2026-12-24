@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Переклад українською"
 date: 2026-10-23
 lang: uk

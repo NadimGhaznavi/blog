@@ -7,8 +7,7 @@ date: 2025-06-27
 category: journal
 tags: 
   - Textual
-  - db4e
-layout: posts
+  - Db4E
 ---
 
 I’ve been deep in the trenches with my **Db4E** project — pulling together Monero mining infrastructure, MongoDB integration, and a bunch of orchestration magic. And for a while, I tried to slap a Urwid-based interface on top of it all.

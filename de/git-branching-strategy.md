@@ -1,6 +1,5 @@
 ---
 layout: single
-author_profile: true
 title: "Git-Branching-Strategie"
 lang: de
 locale: de

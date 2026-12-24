@@ -9,7 +9,7 @@ category: journal
 tags:
   - Aquaponics
   - racoon tiger shrimp
-layout: posts
+layout: article
 permalink: /uk/journal/racoon-tiger-shrimp/
 ---
 

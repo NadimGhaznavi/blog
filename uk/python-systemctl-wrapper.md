@@ -11,7 +11,7 @@ tags:
   - systemd
   - SystemCtl
   - Python
-layout: posts
+layout: article
 permalink: /uk/journal/python-systemctl-wrapper/
 ---
 

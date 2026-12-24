@@ -7,9 +7,9 @@ date: 2026-10-07
 category: journal
 tags: 
   - dynamic-dns
-  - dns
+  - DNS
   - godaddy
-  - self-hosted
+  - Self-Hosted
   - homelab
 ---
 

@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "失控的通用人工智能会如何诞生？"
 date: 2026-12-13
 lang: zh-CN

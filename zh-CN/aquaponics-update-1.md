@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "鱼菜共生进展 #1"
 date: 2024-06-06
 category: journal

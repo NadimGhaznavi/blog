@@ -8,7 +8,7 @@ date: 2025-02-20
 category: journal
 tags:
   - Food
-layout: posts
+layout: article
 permalink: /uk/journal/niku-farms/
 ---
 

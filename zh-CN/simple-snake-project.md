@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Simple Snake：轻松入门强化学习"
 date: 2026-11-29
 lang: zh-CN

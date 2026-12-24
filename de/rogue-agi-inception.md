@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "AGI außer Kontrolle – so könnte sie entstehen"
 date: 2026-12-13
 lang: de

@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Eine Rosenknospe dank der Guppys"
 date: 2026-01-28
 lang: de

@@ -1,6 +1,5 @@
 ---
-layout: posts
-author_profile: true
+layout: article
 title: "Warum Konstanten wichtig sind"
 date: 2025-09-11
 lang: de

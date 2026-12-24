@@ -1,5 +1,5 @@
 ---
-layout: posts
+layout: article
 title: "认真对待常量"
 date: 2025-09-11
 category: journal

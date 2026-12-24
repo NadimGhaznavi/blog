@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Mi primer contenedor con K3s"
 date: 2026-12-17
 lang: es

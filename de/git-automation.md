@@ -1,6 +1,5 @@
 ---
-layout: single
-author_profile: true
+layout: article
 title: "Git-Automatisierung"
 date: 2026-10-21
 lang: de

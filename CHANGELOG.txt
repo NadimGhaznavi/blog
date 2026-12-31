@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Summary
 
+- Rename the sidebar link from “My Website” to “Bear & Moose” and keep its destination unchanged.
 - Illustrated "Building a Private Cloud" with the December 31 K3s deployment and translated the post and diagram into German, Spanish, Ukrainian and Simplified Chinese.
 
 ## Earlier changes

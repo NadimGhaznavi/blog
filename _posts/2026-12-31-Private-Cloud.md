@@ -19,9 +19,9 @@ tags:
   - Astra 6.3
 ---
 
-My professional background is working as a Systems architect and Linux systems professional with 20+ years of experience, including 17+ years in large enterprise environments and 12+ years in the financial services sector. I've seen a lot of good and bad infrastructure, IT, DBA, storage and networking. Now I'm able to apply that experience at lightning speeds. I've rolled out my own private cloud!
+My professional background is working as a Systems architect and Linux systems professional with 20+ years of experience, including 17+ years in large enterprise environments and 12+ years in the financial services sector. I've seen a lot of good and bad infrastructure, IT, DBA, storage and networking, the app teams, and -of course- the business. Now I'm able to apply that experience at lightning speeds. I've rolled out my own private cloud!
 
-While it **is** exciting to build out a streamlined, self-serve IT department for the AI agents working across various projects, I would like to get back to application development. Infrastructure work can seem like an unrewarding chore, but when it's deployed well, and runs smoothly, it's another force multiplier. AI assisted infrastructure rollouts have been super fast and well executed. *Astra 6.3* is a skilled IT resource.
+To be honest, it **is** exciting to build out a streamlined, self-serve IT department for the AI agents I have working across various projects, I would like to get back to application development. Infrastructure work can seem like an unrewarding chore, but when it's deployed well, and runs smoothly, it's another force multiplier. AI assisted infrastructure rollouts have been super fast and well executed. *Astra 6.3* is a skilled IT resource.
 
 *Astra 6.3* continues to surprise me with the quality of the results and the systematic testing of the environment. QR-codes and two factor authentication was one such pleasant addition! Oddly enough, I was actually thinking about 2FA.
 

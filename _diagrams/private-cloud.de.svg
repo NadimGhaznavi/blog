@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024" xml:lang="de">
+  <title>K3s · 35 Container in 31 Pods · 31.12.2026</title>
+  <desc>Zehn Container betreiben Clusterdienste, Identitätsverwaltung und Websites, acht weitere die gemeinsamen Dienste. Von den neun MyCount-Containern laufen acht paarweise in vier Pods mit je einem Collector und HAProxy. RecCity nutzt acht Container. Die sieben geplanten Jobs sind separat aufgeführt.</desc>
+  <g id="cluster">
+    <rect class="internal" x="44" y="182" width="424" height="158" rx="26"/>
+    <use xlink:href="#server" x="66" y="196" width="44" height="44"/>
+    <text x="126" y="229">K3s</text>
+    <text class="label" x="72" y="275">CoreDNS</text>
+    <text class="label" x="72" y="315">Metrics Server</text>
+    <text class="accent" x="440" y="275" text-anchor="end">× 3</text>
+    <text class="accent" x="440" y="315" text-anchor="end">× 1</text>
+  </g>
+  <g id="identity">
+    <rect class="internal" x="44" y="359" width="424" height="158" rx="26"/>
+    <use xlink:href="#person" x="66" y="373" width="44" height="44"/>
+    <text x="126" y="406">Identitäten</text>
+    <text class="label" x="72" y="452">FreeIPA</text>
+    <text class="label" x="72" y="492">Keycloak</text>
+    <text class="accent" x="440" y="452" text-anchor="end">× 2</text>
+    <text class="accent" x="440" y="492" text-anchor="end">× 2</text>
+  </g>
+  <g id="websites">
+    <rect class="internal" x="44" y="536" width="424" height="158" rx="26"/>
+    <use xlink:href="#code" x="66" y="550" width="44" height="44"/>
+    <text x="126" y="583">Websites</text>
+    <text class="label" x="72" y="629">Ax3l · NGINX</text>
+    <text class="label" x="72" y="669">SnakeWeb · NGINX</text>
+    <text class="accent" x="440" y="629" text-anchor="end">× 1</text>
+    <text class="accent" x="440" y="669" text-anchor="end">× 1</text>
+  </g>
+  <g id="shared-services">
+    <rect class="internal" x="490" y="182" width="440" height="512" rx="26"/>
+    <text x="518" y="229">Zentrale Dienste</text>
+    <path class="divider" d="M518 250H902"/>
+    <text x="518" y="290">BMOps</text>
+    <text class="accent" x="902" y="290" text-anchor="end">× 1</text>
+    <text class="note" x="518" y="321">Ressourcen bereitstellen</text>
+    <text x="518" y="360">BMConHub</text>
+    <text class="accent" x="902" y="360" text-anchor="end">× 1</text>
+    <text class="note" x="518" y="391">Image-Katalog</text>
+    <text x="518" y="430">BMDynIP</text>
+    <text class="accent" x="902" y="430" text-anchor="end">× 1</text>
+    <text class="note" x="518" y="461">Dynamisches DNS</text>
+    <text x="518" y="500">BMGeoIP</text>
+    <text class="accent" x="902" y="500" text-anchor="end">× 2</text>
+    <text class="note" x="518" y="531">IP-Geolokalisierung</text>
+    <text x="518" y="570">BMSMTP</text>
+    <text class="accent" x="902" y="570" text-anchor="end">× 2</text>
+    <text class="note" x="518" y="601">Mail-Relay</text>
+    <text x="518" y="640">DevLog</text>
+    <text class="accent" x="902" y="640" text-anchor="end">× 1</text>
+    <text class="note" x="518" y="671">Zeiterfassung für Git</text>
+  </g>
+  <g id="mycount">
+    <rect class="group" x="952" y="182" width="540" height="335" rx="26"/>
+    <text x="980" y="229">MyCount</text>
+    <text class="note" x="1464" y="228" text-anchor="end">9 Container</text>
+    <g id="mycount-dev">
+      <text class="accent" x="980" y="277">DEV</text>
+      <text class="label" x="1464" y="277" text-anchor="end">2 Pods</text>
+      <rect class="internal" x="980" y="294" width="484" height="60" rx="20"/>
+      <text class="label" x="1004" y="333">collector + HAProxy</text>
+      <text class="accent" x="1440" y="333" text-anchor="end">× 2</text>
+    </g>
+    <g id="mycount-prod">
+      <text class="accent" x="980" y="389">PROD</text>
+      <text class="label" x="1464" y="389" text-anchor="end">3 Pods</text>
+      <rect class="internal" x="980" y="408" width="484" height="52" rx="20"/>
+      <text class="label" x="1004" y="442">collector + HAProxy</text>
+      <text class="accent" x="1440" y="442" text-anchor="end">× 2</text>
+      <text class="label" x="1004" y="498">control</text>
+      <text class="accent" x="1440" y="498" text-anchor="end">× 1</text>
+    </g>
+  </g>
+  <g id="reccity-dev">
+    <rect class="internal" x="952" y="536" width="540" height="158" rx="26"/>
+    <text x="980" y="583">RecCity <tspan class="accent">DEV</tspan></text>
+    <text class="note" x="1464" y="582" text-anchor="end">8 Container</text>
+    <text class="label" x="980" y="629">RecCity + Vorschau</text>
+    <text class="accent" x="1464" y="629" text-anchor="end">1 + 1</text>
+    <text class="label" x="980" y="669">HAProxy</text>
+    <text class="accent" x="1464" y="669" text-anchor="end">× 6</text>
+  </g>
+  <g id="cronjobs">
+    <rect class="internal" x="44" y="715" width="1448" height="95" rx="26"/>
+    <text x="72" y="774">Geplante Jobs</text>
+    <path class="divider" d="M468 733V792"/>
+    <text class="label" x="518" y="772">SMART <tspan class="accent">× 5</tspan></text>
+    <text class="label" x="792" y="772">MyCount · cities <tspan class="accent">× 1</tspan></text>
+    <text class="label" x="1140" y="772">MyCount · isoforest <tspan class="accent">× 1</tspan></text>
+  </g>
+</svg>

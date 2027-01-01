@@ -18,7 +18,7 @@ tags:
   - OpenAI
 ---
 
-Bisher habe ich mein ChatGPT-Konto vor allem genutzt, um Dinge zu bauen. Anwendungen, Infrastruktur, Dienste. Ich habe auch schon mehrfach Laufzeitumgebungen für KI-Agenten gebaut und monatelang Experimente damit laufen lassen ([Ax3l v3.x](https://ax3l.osoyalce.com/ver3.x/) und [Ax3l v5.x](https://ax3l.osoyalce.com/)). Dabei hatte ich ein unbegrenztes Tokenbudget, denn ich habe das kleine Modell [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B) lokal betrieben. Qwen 3.5 ist ein robustes kleines Pony. Daneben wirkt Astra 6.3 wie eine Rakete auf dem Weg zum Mars.
+Bisher habe ich mein ChatGPT-Konto vor allem genutzt, um Dinge zu bauen. Anwendungen, Infrastruktur, Dienste. Ich habe auch schon mehrfach Laufzeitumgebungen für KI-Agenten gebaut und monatelang Experimente damit laufen lassen ([Ax3l v3.x](https://ax3l.osoyalce.com/ver3.x/) und [Ax3l v5.x](https://ax3l.osoyalce.com/)). Dabei hatte ich ein unbegrenztes Tokenbudget, denn ich habe das kleine Modell [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)) lokal betrieben. Qwen 3.5 ist ein robustes kleines Pony. Daneben wirkt Astra 6.3 wie eine Rakete auf dem Weg zum Mars.
 
 Ich habe ein ChatGPT-Pro-Abo und wollte vorsichtig und unter kontrollierten Bedingungen ausprobieren, wie sich ChatGPT damit als Inferenz-Backend für meine KI-Anwendungen schlägt. Also habe ich das hier gebaut.
 

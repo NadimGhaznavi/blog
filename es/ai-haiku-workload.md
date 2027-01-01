@@ -18,7 +18,7 @@ tags:
   - OpenAI
 ---
 
-Hasta ahora he usado mi cuenta de ChatGPT sobre todo para que me ayude a crear cosas. Aplicaciones, infraestructura, servicios. También he montado entornos de ejecución para agentes de IA y en más de una ocasión he dejado experimentos en marcha durante meses ([Ax3l v3.x](https://ax3l.osoyalce.com/ver3.x/) y [Ax3l v5.x](https://ax3l.osoyalce.com/)). En esos casos tenía un presupuesto de tokens ilimitado porque todo funcionaba con un modelo pequeño que ejecutaba en local, [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B). Qwen 3.5 es un poni pequeño y resistente. A su lado, Astra 6.3 parece un cohete rumbo a Marte.
+Hasta ahora he usado mi cuenta de ChatGPT sobre todo para que me ayude a crear cosas. Aplicaciones, infraestructura, servicios. También he montado entornos de ejecución para agentes de IA y en más de una ocasión he dejado experimentos en marcha durante meses ([Ax3l v3.x](https://ax3l.osoyalce.com/ver3.x/) y [Ax3l v5.x](https://ax3l.osoyalce.com/)). En esos casos tenía un presupuesto de tokens ilimitado porque todo funcionaba con un modelo pequeño que ejecutaba en local, [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)). Qwen 3.5 es un poni pequeño y resistente. A su lado, Astra 6.3 parece un cohete rumbo a Marte.
 
 Tengo una suscripción a ChatGPT Pro y quería probar, con cuidado y en condiciones controladas, qué tal funcionaba ChatGPT como motor de inferencia para mis tareas de IA. Así que monté esto.
 

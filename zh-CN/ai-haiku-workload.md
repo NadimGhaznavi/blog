@@ -18,7 +18,7 @@ tags:
   - OpenAI
 ---
 
-以前我登录 ChatGPT 账号，主要是想让它帮我做些东西，比如开发应用、搭建基础设施、部署服务。我也给智能体搭过运行框架，做过好几次一跑就是几个月的实验（[Ax3l v3.x](https://ax3l.osoyalce.com/ver3.x/) 和 [Ax3l v5.x](https://ax3l.osoyalce.com/)）。那时用多少 token 都行，因为我用的是在本地跑的小模型 [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B)。Qwen 3.5 是匹结实耐跑的小马。跟它一比，Astra 6.3 简直就是一枚飞往火星的火箭。
+以前我登录 ChatGPT 账号，主要是想让它帮我做些东西，比如开发应用、搭建基础设施、部署服务。我也给智能体搭过运行框架，做过好几次一跑就是几个月的实验（[Ax3l v3.x](https://ax3l.osoyalce.com/ver3.x/) 和 [Ax3l v5.x](https://ax3l.osoyalce.com/)）。那时用多少 token 都行，因为我用的是在本地跑的小模型 [Qwen 3.5 9B](https://huggingface.co/Qwen/Qwen3.5-9B))。Qwen 3.5 是匹结实耐跑的小马。跟它一比，Astra 6.3 简直就是一枚飞往火星的火箭。
 
 我订了 ChatGPT Pro，想试试用这个账号给我的 AI 任务做后端推理。为了稳妥起见，我打算先在可控的条件下试一试，于是就搭了这么一套系统。
 

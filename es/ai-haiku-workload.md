@@ -48,4 +48,6 @@ dan@sally:/opt/prod/haiku/bin$
 > Una mano quita la escarcha del cristal<br>
 > Una madre devuelve el saludo
 
+![El panel de Bear & Moose AI muestra 501 tokens en tres llamadas de Haiku en 24 horas. La cuenta ha consumido el 17 % de su cuota de OpenAI.](/images/2027-01-01-inference-usage.png)
+
 ¡Qué pasada! ¿A que sí? 🧾

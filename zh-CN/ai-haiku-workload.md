@@ -48,4 +48,6 @@ dan@sally:/opt/prod/haiku/bin$
 > 一手拭去窗上霜<br>
 > 母亲也挥手
 
+![Bear & Moose AI 用量面板显示，Haiku 在 24 小时内调用了 3 次，共消耗 501 个 token。整个账户已用掉 OpenAI 配额的 17%。](/images/2027-01-01-inference-usage.png)
+
 挺酷的吧！ 🧾

@@ -48,4 +48,6 @@ dan@sally:/opt/prod/haiku/bin$
 > Eine Hand wischt Reif vom Glas<br>
 > Mutter winkt zurück
 
+![Das Dashboard von Bear & Moose AI zeigt 501 Token für drei Haiku-Aufrufe in 24 Stunden. 17 % des OpenAI-Kontingents des Kontos sind verbraucht.](/images/2027-01-01-inference-usage.png)
+
 Schon cool, oder? 🧾

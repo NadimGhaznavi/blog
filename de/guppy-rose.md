@@ -33,6 +33,9 @@ Wasser aus meinem Aquarium wird in das Kiesbeet gepumpt, in dem die Pflanzenwurz
 Die einzigen *Zutaten* sind:
 
 - Leitungswasser. Ich lasse es 48 Stunden stehen, damit das Chlor entweichen kann. Sonst könnten die Fische sterben. Das wäre schlecht.
+
+  **Nachtrag vom Januar 2027:** Als ich diesen Beitrag schrieb, ließ ich das Wasser 48 Stunden stehen. Dadurch kann freies Chlor entweichen, Monochloramin hingegen lässt sich so nicht zuverlässig entfernen. Letzteres wird im Woodward-Trinkwassersystem von Hamilton eingesetzt. Das Nachfüllwasser sollte man aufbereiten und testen, bevor man es in eine Aquaponikanlage gibt. Siehe meine [aktualisierten Hinweise zur Leitungswasseraufbereitung](https://github.com/NadimGhaznavi/kb/blob/main/pages/Aquaponics.md#treating-tap-water).
+
 - Ein wenig Futter für die Guppys, einmal täglich. Die Guppys verwenden übrigens das Pronomen „sie“. Es sind schließlich viele.
 
 Das ist alles.

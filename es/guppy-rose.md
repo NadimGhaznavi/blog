@@ -33,6 +33,9 @@ Una bomba lleva el agua del acuario a la cama de grava donde están las raíces 
 Los únicos *insumos* son:
 
 - Agua de la llave. La dejo reposar 48 horas para que el cloro tenga tiempo de evaporarse. De lo contrario, los peces podrían morir. Y eso sería malo.
+
+  **Actualización de enero de 2027:** Cuando escribí esto, dejaba reposar el agua durante 48 horas. Esto puede reducir el cloro libre, pero no elimina de forma fiable la monocloramina, que se utiliza en el sistema de agua potable Woodward de Hamilton. Hay que tratar y analizar el agua de reposición antes de añadirla a un sistema de acuaponía. Véanse mis [notas actualizadas sobre el tratamiento del agua de la llave](https://github.com/NadimGhaznavi/kb/blob/main/pages/Aquaponics.md#treating-tap-water).
+
 - Una pequeña ración diaria para los guppies. Los guppies usan el pronombre «ellos». ¡Son muchos!
 
 Eso es todo.

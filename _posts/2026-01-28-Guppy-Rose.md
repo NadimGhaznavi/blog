@@ -30,6 +30,9 @@ Water from my fish tank is pumped into a gravel bed where the plant’s roots li
 The only “*inputs*” are:
 
 - Tap water. I let it sit 48 hours so the chlorine has time to evaporate. Otherwise, the fish would be killed. That would be bad.
+
+  **January 2027 update:** When I wrote this, I let the water sit for 48 hours. That can reduce free chlorine, but it does not reliably remove monochloramine, which Hamilton’s Woodward water system uses. Treat and test the top-up water before adding it to an aquaponics system. See my [updated tap-water notes](https://github.com/NadimGhaznavi/kb/blob/main/pages/Aquaponics.md#treating-tap-water).
+
 - A small daily feeding of the guppies. The guppies use the pronoun they/them. They are many.
 
 That’s it.

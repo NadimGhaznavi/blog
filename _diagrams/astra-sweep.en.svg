@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024" xml:lang="en">
+  <title>1  /  The cost of a lap</title>
+  <desc>The intended route covers 400 cells. The snake initially has 300 moves. Three runs peaked at 18, 13 and 12.</desc>
+  <g id="cycle">
+    <text x="344" y="214" text-anchor="middle">One lap · 400 moves</text>
+    <path class="link" d="M90 473V266H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117v27H603v27H117H90V507"/>
+  </g>
+  <g id="budget">
+    <text x="703" y="214" text-anchor="start">Moves available at the start</text>
+    <text class="note" x="703" y="264" text-anchor="start">3 cells × 100 moves per cell</text>
+    <rect class="external" x="705" y="300" width="735" height="49" rx="12"/>
+    <rect class="internal" x="705" y="300" width="551" height="49" rx="12"/>
+    <text class="note" x="705" y="397" text-anchor="start">0</text>
+    <text class="accent" x="1256" y="397" text-anchor="middle">300</text>
+    <text class="label" x="1440" y="397" text-anchor="middle">400</text>
+    <text x="703" y="475" text-anchor="start">Best game for each seed</text>
+    <text class="label" x="706" y="543" text-anchor="start">1970</text>
+    <rect class="internal" x="881" y="519" width="468" height="29" rx="7"/>
+    <text class="accent" x="1371" y="544" text-anchor="start">18</text>
+    <text class="label" x="706" y="618" text-anchor="start">42137</text>
+    <rect class="internal" x="881" y="594" width="338" height="29" rx="7"/>
+    <text class="accent" x="1241" y="619" text-anchor="start">13</text>
+    <text class="label" x="706" y="693" text-anchor="start">8675309</text>
+    <rect class="internal" x="881" y="669" width="312" height="29" rx="7"/>
+    <text class="accent" x="1215" y="694" text-anchor="start">12</text>
+    <path class="divider" d="M702 736H1472"/>
+    <text x="705" y="794" text-anchor="start">Mean high score</text>
+    <text x="1424" y="794" text-anchor="end">14.33</text>
+  </g>
+</svg>

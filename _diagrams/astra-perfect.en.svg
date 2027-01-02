@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024" xml:lang="en">
+  <title>2  /  What happened at game 1,484?</title>
+  <desc>In the 17 games before exploration stopped, the highest score was 146. In the final 17 games the snake scored 397 every time.</desc>
+  <g id="last-34-games">
+    <text x="52" y="211" text-anchor="start">Food eaten per game</text>
+    <text class="note" x="1478" y="211" text-anchor="end">Seed 1970   /   Final 34 games</text>
+    <text class="label" x="123" y="720" text-anchor="end">0</text>
+    <path class="divider" d="M146 711H1480"/>
+    <text class="label" x="123" y="620" text-anchor="end">100</text>
+    <path class="divider" d="M146 611H1480"/>
+    <text class="label" x="123" y="520" text-anchor="end">200</text>
+    <path class="divider" d="M146 511H1480"/>
+    <text class="label" x="123" y="420" text-anchor="end">300</text>
+    <path class="divider" d="M146 411H1480"/>
+    <text class="label" x="123" y="323" text-anchor="end">397</text>
+    <path class="divider" d="M146 314H1480"/>
+    <rect class="external" x="157" y="643" width="23" height="68" rx="4"/>
+    <rect class="external" x="196" y="655" width="23" height="56" rx="4"/>
+    <rect class="external" x="235" y="670" width="23" height="41" rx="4"/>
+    <rect class="external" x="274" y="632" width="23" height="79" rx="4"/>
+    <rect class="external" x="313" y="663" width="23" height="48" rx="4"/>
+    <rect class="external" x="352" y="668" width="23" height="43" rx="4"/>
+    <rect class="external" x="391" y="681" width="23" height="30" rx="4"/>
+    <rect class="external" x="430" y="565" width="23" height="146" rx="4"/>
+    <rect class="external" x="469" y="644" width="23" height="67" rx="4"/>
+    <rect class="external" x="508" y="664" width="23" height="47" rx="4"/>
+    <rect class="external" x="547" y="625" width="23" height="86" rx="4"/>
+    <rect class="external" x="586" y="647" width="23" height="64" rx="4"/>
+    <rect class="external" x="625" y="666" width="23" height="45" rx="4"/>
+    <rect class="external" x="664" y="667" width="23" height="44" rx="4"/>
+    <rect class="external" x="703" y="691" width="23" height="20" rx="4"/>
+    <rect class="external" x="742" y="671" width="23" height="40" rx="4"/>
+    <rect class="external" x="781" y="658" width="23" height="53" rx="4"/>
+    <rect class="internal" x="820" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="859" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="898" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="937" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="976" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1015" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1054" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1093" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1132" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1171" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1210" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1249" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1288" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1327" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1366" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1405" y="314" width="23" height="397" rx="4"/>
+    <rect class="internal" x="1444" y="314" width="23" height="397" rx="4"/>
+    <text class="label" x="475" y="275" text-anchor="middle">Random exploration active</text>
+    <text class="accent" x="1144" y="275" text-anchor="middle">17 full boards in a row</text>
+    <path class="divider" d="M810 289V728"/>
+    <text class="label" x="169" y="760" text-anchor="middle">1,467</text>
+    <text class="label" x="832" y="760" text-anchor="middle">1,484</text>
+    <text class="label" x="1456" y="760" text-anchor="middle">1,500</text>
+    <text class="note" x="810" y="806" text-anchor="middle">Game number</text>
+  </g>
+</svg>

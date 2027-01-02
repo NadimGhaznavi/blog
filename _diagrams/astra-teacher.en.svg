@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024" xml:lang="en">
+  <title>3  /  Who taught the network?</title>
+  <desc>A programmed teacher trains navigation. Rewards from play train a local fallback. At play time a network scores the three moves and Snake Lab chooses the highest.</desc>
+  <g id="training">
+    <text x="50" y="214" text-anchor="start">Training</text>
+    <text class="note" x="1470" y="214" text-anchor="end">Two sources of teaching signals</text>
+    <rect class="internal" x="49" y="246" width="490" height="136" rx="24"/>
+    <text x="294" y="302" text-anchor="middle">Programmed teacher</text>
+    <text class="note" x="294" y="348" text-anchor="middle">Sweep and shortcut rules</text>
+    <path class="link" d="M550 334H869"/>
+    <text class="accent" x="707" y="307" text-anchor="middle">1,728 examples</text>
+    <rect class="internal" x="878" y="246" width="608" height="136" rx="24"/>
+    <text x="1182" y="302" text-anchor="middle">Navigation network</text>
+    <text class="note" x="1182" y="348" text-anchor="middle">14 inputs · 64 hidden units · 4 outputs</text>
+    <rect class="internal" x="49" y="426" width="490" height="136" rx="24"/>
+    <text x="294" y="482" text-anchor="middle">Experience replay</text>
+    <text class="note" x="294" y="528" text-anchor="middle">Moves from actual games</text>
+    <path class="link" d="M550 514H869"/>
+    <text class="accent" x="707" y="487" text-anchor="middle">Clipped rewards</text>
+    <rect class="internal" x="878" y="426" width="608" height="136" rx="24"/>
+    <text x="1182" y="482" text-anchor="middle">Local network</text>
+    <text class="note" x="1182" y="528" text-anchor="middle">2 inputs · 8 hidden units · 1 output</text>
+  </g>
+  <g id="inference">
+    <path class="divider" d="M49 599H1485"/>
+    <text x="50" y="655" text-anchor="start">During play</text>
+    <text class="note" x="1470" y="655" text-anchor="end">When Snake Lab asks the model for a move</text>
+    <rect class="external" x="49" y="692" width="396" height="116" rx="24"/>
+    <text x="247" y="761" text-anchor="middle">Observations</text>
+    <path class="link" d="M456 750H540"/>
+    <rect class="internal" x="550" y="692" width="477" height="116" rx="24"/>
+    <text x="789" y="740" text-anchor="middle">Navigation network</text>
+    <text class="note" x="789" y="783" text-anchor="middle">Local if tracking fails</text>
+    <text class="accent" x="1150" y="734" text-anchor="middle">3 scores</text>
+    <path class="link" d="M1039 761H1260"/>
+    <rect class="external" x="1270" y="692" width="216" height="116" rx="24"/>
+    <text x="1378" y="742" text-anchor="middle">Snake Lab</text>
+    <text class="label" x="1378" y="782" text-anchor="middle">argmax</text>
+  </g>
+</svg>

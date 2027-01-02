@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1536 1024" xml:lang="en">
+  <title>4  /  Could the snake win yet?</title>
+  <desc>In Astra’s JavaScript replica two frozen networks played the same 32 fresh games with exploration off. One won four games and the other won thirteen. Neither training run had recorded a win yet.</desc>
+  <text x="64" y="221">Astra’s JavaScript replica</text>
+  <text class="note" x="1472" y="221" text-anchor="end">Same 32 test games   /   Exploration off</text>
+  <g id="seed-42137">
+    <text x="64" y="308">Frozen after game 500</text>
+    <text x="532" y="308" class="note">Training seed 42137</text>
+    <text x="1472" y="308" text-anchor="end">4 wins out of 32</text>
+    <rect class="internal" x="66" y="351" width="28" height="46" rx="6"/>
+    <rect class="internal" x="110" y="351" width="28" height="46" rx="6"/>
+    <rect class="internal" x="154" y="351" width="28" height="46" rx="6"/>
+    <rect class="internal" x="198" y="351" width="28" height="46" rx="6"/>
+    <circle class="external" cx="256" cy="374" r="10"/>
+    <circle class="external" cx="300" cy="374" r="10"/>
+    <circle class="external" cx="344" cy="374" r="10"/>
+    <circle class="external" cx="388" cy="374" r="10"/>
+    <circle class="external" cx="436" cy="374" r="10"/>
+    <circle class="external" cx="480" cy="374" r="10"/>
+    <circle class="external" cx="524" cy="374" r="10"/>
+    <circle class="external" cx="568" cy="374" r="10"/>
+    <circle class="external" cx="612" cy="374" r="10"/>
+    <circle class="external" cx="656" cy="374" r="10"/>
+    <circle class="external" cx="700" cy="374" r="10"/>
+    <circle class="external" cx="744" cy="374" r="10"/>
+    <circle class="external" cx="792" cy="374" r="10"/>
+    <circle class="external" cx="836" cy="374" r="10"/>
+    <circle class="external" cx="880" cy="374" r="10"/>
+    <circle class="external" cx="924" cy="374" r="10"/>
+    <circle class="external" cx="968" cy="374" r="10"/>
+    <circle class="external" cx="1012" cy="374" r="10"/>
+    <circle class="external" cx="1056" cy="374" r="10"/>
+    <circle class="external" cx="1100" cy="374" r="10"/>
+    <circle class="external" cx="1148" cy="374" r="10"/>
+    <circle class="external" cx="1192" cy="374" r="10"/>
+    <circle class="external" cx="1236" cy="374" r="10"/>
+    <circle class="external" cx="1280" cy="374" r="10"/>
+    <circle class="external" cx="1324" cy="374" r="10"/>
+    <circle class="external" cx="1368" cy="374" r="10"/>
+    <circle class="external" cx="1412" cy="374" r="10"/>
+    <circle class="external" cx="1456" cy="374" r="10"/>
+  </g>
+  <g id="seed-1970">
+    <text x="64" y="539">Frozen after game 750</text>
+    <text x="532" y="539" class="note">Training seed 1970</text>
+    <text x="1472" y="539" text-anchor="end">13 wins out of 32</text>
+    <rect class="internal" x="66" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="110" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="154" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="198" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="242" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="286" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="330" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="374" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="422" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="466" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="510" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="554" y="582" width="28" height="46" rx="6"/>
+    <rect class="internal" x="598" y="582" width="28" height="46" rx="6"/>
+    <circle class="external" cx="656" cy="605" r="10"/>
+    <circle class="external" cx="700" cy="605" r="10"/>
+    <circle class="external" cx="744" cy="605" r="10"/>
+    <circle class="external" cx="792" cy="605" r="10"/>
+    <circle class="external" cx="836" cy="605" r="10"/>
+    <circle class="external" cx="880" cy="605" r="10"/>
+    <circle class="external" cx="924" cy="605" r="10"/>
+    <circle class="external" cx="968" cy="605" r="10"/>
+    <circle class="external" cx="1012" cy="605" r="10"/>
+    <circle class="external" cx="1056" cy="605" r="10"/>
+    <circle class="external" cx="1100" cy="605" r="10"/>
+    <circle class="external" cx="1148" cy="605" r="10"/>
+    <circle class="external" cx="1192" cy="605" r="10"/>
+    <circle class="external" cx="1236" cy="605" r="10"/>
+    <circle class="external" cx="1280" cy="605" r="10"/>
+    <circle class="external" cx="1324" cy="605" r="10"/>
+    <circle class="external" cx="1368" cy="605" r="10"/>
+    <circle class="external" cx="1412" cy="605" r="10"/>
+    <circle class="external" cx="1456" cy="605" r="10"/>
+  </g>
+  <path class="divider" d="M64 453H1472"/>
+  <g id="legend">
+    <rect class="internal" x="66" y="697" width="28" height="46" rx="6"/>
+    <text class="label" x="116" y="729">Filled the board</text>
+    <circle class="external" cx="406" cy="720" r="10"/>
+    <text class="label" x="438" y="729">Fell short</text>
+    <text class="note" x="1472" y="729" text-anchor="end">Grouped by result, in two separate runs</text>
+  </g>
+</svg>
